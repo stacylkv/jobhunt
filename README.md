@@ -96,7 +96,9 @@ The template prefers Lato, then Arial and other system sans-serif fonts. Install
 
 ### Existing installations
 
-Update the checkout linked at `~/.claude/skills/jobs` to get the editorial reference on your next CV writing or revision request. Your existing hunt directory, profile, and master work with the reference as they are. Use `/jobs revise <application>` to edit an existing draft. If its status is anything other than `drafted`, the skill first archives the current CV and cover-letter files under the application's `versions/` directory and records the archive path in `fit.md`.
+Update the checkout linked at `~/.claude/skills/jobs` to get the editorial reference on your next CV writing or revision request. Your existing hunt directory, profile, and master work with the reference as they are. Use `/jobs revise <application>` to edit an existing draft. Before editing, the skill saves the existing CV and cover-letter HTML and PDFs under the application's `versions/` directory, including for unsent drafts. Find the snapshot path and the status at the time of the revision in `fit.md` → Notes. Repeat revisions on the same day have separate snapshots.
+
+Running `/jobs draft <url>` again for the same listing uses this revision flow in the original folder. Daily drafting skips applications it already has and considers the next eligible listing.
 
 If you also want to adopt the redesigned HTML layout, back up your personal master, start with a separate copy of the template, and transfer your content, experience entries, `data-src` attributes, and `opt` markers. The stylesheet expects separate title and date spans in each `.role` entry. Review the copy before replacing your master. To apply the layout to an earlier application, update its HTML and render its PDF again.
 

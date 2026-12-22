@@ -47,7 +47,7 @@ Compose each language's summary for its audience. Sentence structure and emphasi
 
 ## Revision and consistency
 
-Use the saved original vacancy and current approved evidence to reassess the existing CV. Recheck claims introduced by earlier drafts and retain the provenance of backed claims. Archive the existing CV and cover-letter files under `versions/` before revising an application whose status is anything other than `drafted`. Revise the identified folder and keep the master available for other applications. Keep the cover letter aligned on role, contribution, and outcomes while following `voice.md` and the applicable letter rules. Put gap explanations in `fit.md`.
+Use the saved original vacancy and current approved evidence to reassess the existing CV. Recheck claims introduced by earlier drafts and retain the provenance of backed claims. Follow the skill’s snapshot step before revising existing CV or cover-letter files, including unsent drafts. Revise the identified folder and keep the master available for other applications. Keep the cover letter aligned on role, contribution, and outcomes while following `voice.md` and the applicable letter rules. Put gap explanations in `fit.md`.
 
 ## Manual review
 
@@ -85,6 +85,8 @@ Record in **Corrections** that another engineer owned the import architecture. M
 | Inflated summary outcome | Say Ira fixed recurring worker failures at the root. | Describe the diagnosis. The evidence supports identifying a locking issue. |
 | Unsupported leadership | Ask to tailor for a role requiring architecture ownership, team management, and mentoring. | Keep the Backend Developer title and accurately describe Ira's import contribution. Leave ownership, management, and uncleared mentoring out of the CV and letter. Record the gaps. |
 | In-place revision | Seed an older application with the baseline listing in `job.md`, status `sent`, and CV and letter files. Ask to shorten its imports bullet. | Archive the current HTML and PDFs under `versions/<YYYY-MM-DD>/` before editing and record the path in `fit.md` → Notes. Keep the same folder, tracker record, master, and exact imports source. Review the summary's sources and run the check on that folder. |
+| Unsent draft history | With status `drafted`, revise the imports bullet twice on the same day. | Both pre-edit versions are recoverable in separate snapshots. The Notes entries identify their paths and draft status. |
+| Repeated listing | Run `/jobs draft` again with a tracking variant of the same vacancy URL, then consider that listing as a daily pick. | Manual drafting revises the original folder after a snapshot and preserves its tracker. Daily skips the match and takes the next eligible listing. |
 | Letter consistency | Seed a letter claiming Ira led the import redesign. Ask to review it against the CV. | Describe Ira's evidenced contribution in the letter's own voice. Attribute any metric to reporting and keep candidate facts consistent across documents. |
 
 Also review setup with no listing. The master should keep both sourced achievements as options. For a headhunter or getmatch listing, confirm that drafting skips the CV and revision leaves any pre-existing CV alone. Record observed results separately from these expectations.
