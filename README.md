@@ -96,9 +96,9 @@ The template prefers Lato, then Arial and other system sans-serif fonts. Install
 
 ### Existing installations
 
-Update the checkout linked at `~/.claude/skills/jobs` to get the editorial reference on your next CV writing or revision request. Your existing hunt directory, profile, and master work with the reference as they are. Use `/jobs revise <application>` to edit an existing draft. Before editing, the skill saves the existing CV and cover-letter HTML and PDFs under the application's `versions/` directory, including for unsent drafts. Find the snapshot path and the status at the time of the revision in `fit.md` → Notes. Repeat revisions on the same day have separate snapshots.
+Update the checkout linked at `~/.claude/skills/jobs` to get the editorial reference on your next CV writing or revision request. Your existing hunt directory, profile, and master work with the reference as they are. Use `/jobs revise <application>` to edit an existing draft against its newest saved listing. If there has been no refresh, the skill uses the original listing in `job.md`. Before editing, the skill saves the existing CV and cover-letter HTML and PDFs under `versions/<YYYY-MM-DD>/<HHMMSS>/`, including for unsent drafts. Find the snapshot path and the status at the time of the revision in `fit.md` → Notes.
 
-Running `/jobs draft <url>` again for the same listing uses this revision flow in the original folder. Daily drafting skips applications it already has and considers the next eligible listing.
+Running `/jobs draft <url>` again fetches the current vacancy, saves the full text in the application folder as `listing-<YYYY-MM-DD>-<HHMMSS>.md`, and uses it for the revision. The original listing stays in `job.md`. If the posting is closed or the refresh fails, the skill offers to revise against the newest saved listing. Daily drafting skips applications it already has and considers the next eligible listing.
 
 If you also want to adopt the redesigned HTML layout, back up your personal master, start with a separate copy of the template, and transfer your content, experience entries, `data-src` attributes, and `opt` markers. The stylesheet expects separate title and date spans in each `.role` entry. Review the copy before replacing your master. To apply the layout to an earlier application, update its HTML and render its PDF again.
 
