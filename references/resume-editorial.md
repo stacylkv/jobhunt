@@ -36,7 +36,7 @@ Fictional before/after examples using the evidence in the evaluation below:
 3. Rank sourced achievements by relevance and distinctiveness. Select and reorder the strongest bullets within their roles. Drop irrelevant optional bullets. Select supported skills and put the most relevant first, retaining any caveats.
 4. Rewrite where wording improves clarity or alignment. Use the vacancy's terms only when they describe the same evidenced work. Keep employment history and the scope, context, and attribution of each claim accurate.
 5. Review the full CV for repeated contributions and unsupported inferences. Preserve the HTML structure, stylesheet, classes, and `data-src` on retained content, including `opt` on retained optional bullets. Match `lang` to the CV language chosen under `criteria.md` → Languages.
-6. Aim for one page. Use a second page only if relevant experience still does not fit after dropping irrelevant `opt` content, typically for lead roles or long relevant histories. Use at most two pages.
+6. Follow any page target or limit in `criteria.md` → CV rules. Otherwise, aim for one page. Use a second page only if relevant experience still does not fit after dropping irrelevant `opt` content, typically for lead roles or long relevant histories. Use at most two pages by default.
 
 ## English and Russian
 
